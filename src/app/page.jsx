@@ -1,0 +1,1 @@
+export default function Home(){return (<div><h1>Donathon Board</h1><p>Перейдите на <a href="/board">/board</a>, <a href="/wheel">/wheel</a> или <a href="/inventory">/inventory</a>.</p></div>)}
